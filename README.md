@@ -1,52 +1,27 @@
 # Orizon Soluções — Website
 
-Website institucional da **Orizon Soluções**, desenvolvido para apresentar a empresa, seus projetos e sua atuação em tecnologia.
+O **Orizon Website** é o site institucional da Orizon Soluções. Foi desenvolvido para apresentar a identidade da empresa, sua atuação em tecnologia e os projetos que fazem parte do seu portfólio.
 
-## Tecnologias
+A proposta é oferecer uma presença digital clara e profissional, reunindo em um único espaço informações sobre a empresa e suas soluções.
 
-- **Next.js**
-- **React**
-- **TypeScript**
-- **Tailwind CSS**
+## Objetivos
 
-## Executar localmente
-
-### Pré-requisitos
-
-- Node.js
-- npm
-
-### Instalação
-
-```bash
-git clone https://github.com/Orizon-Solucoes/orizon-website.git
-cd orizon-website
-npm install
-npm run dev
-```
-
-Acesse [http://localhost:3000](http://localhost:3000).
-
-### Build de produção
-
-```bash
-npm run build
-npm run start
-```
-
-## Estrutura
-
-- `app/` — páginas, layouts e estilos da aplicação.
-- `public/` — logotipos, imagens e arquivos estáticos.
+- Apresentar a Orizon Soluções e sua identidade.
+- Dar visibilidade aos projetos e sistemas desenvolvidos.
+- Comunicar a atuação da empresa em desenvolvimento de software, websites e infraestrutura de TI.
+- Oferecer uma experiência de navegação responsiva e consistente com a identidade visual da marca.
 
 ## Identidade visual
 
-A interface utiliza uma identidade visual tecnológica, com base escura, tons de azul e componentes de alto contraste.
+A interface utiliza uma linguagem visual tecnológica, com base escura, tons de azul e elementos de alto contraste, mantendo a apresentação alinhada à identidade da Orizon Soluções.
 
-## Links
+## Tecnologias
 
-- **Website:** https://orizonsolucoes.vercel.app/
-- **Repositório:** https://github.com/Orizon-Solucoes/orizon-website
+Next.js · React · TypeScript · Tailwind CSS
+
+## Website
+
+https://orizonsolucoes.vercel.app/
 
 ---
 
